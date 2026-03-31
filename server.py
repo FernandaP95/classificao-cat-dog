@@ -1,3 +1,5 @@
+# Projeto PawVision - Servidor Local para Visualização de Imagens
+
 import http.server
 import socketserver
 import webbrowser
